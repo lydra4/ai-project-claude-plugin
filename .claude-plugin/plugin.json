@@ -1,0 +1,9 @@
+{
+  "name": "ai-project",
+  "version": "1.0.0",
+  "description": "Claude Code skills for projects made from ai-project-folder-structure",
+  "author": {
+    "name": "lydra4"
+  },
+  "repository": "https://github.com/lydra4/ai-project-claude-plugin"
+}

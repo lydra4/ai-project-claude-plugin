@@ -1,0 +1,14 @@
+{
+  "name": "lydra4-plugins",
+  "description": "Claude Code plugins for lydra4's AI projects",
+  "owner": {
+    "name": "lydra4"
+  },
+  "plugins": [
+    {
+      "name": "ai-project",
+      "source": "./",
+      "description": "Claude Code skills for projects made from ai-project-folder-structure"
+    }
+  ]
+}
