@@ -17,8 +17,9 @@ description: Check changes the user just made, add or update unit tests when the
    missing, extra, or different. If nothing was agreed, check them against CLAUDE.md instead
    (layout, `tests/test_<module>.py` naming, reusable code in `src/` not `notebooks/`,
    EAFP/LBYL and specific-exception rules).
-4. Check test coverage of the change. For every new or changed function in `src/`, find tests in
-   `tests/test_<module>.py` that exercise the new behaviour.
+4. Check test coverage of the change. For every new or changed function in `src/`, find tests that
+   exercise the new behaviour in the test file CLAUDE.md's Layout section gives for its module
+   (for example `tests/test_<module>.py` or `tests/unit/<package>/test_<module>.py`).
    - If tests are missing, or existing tests fail only because the code was intentionally changed
      (renamed, moved, new parameter), add or update them, following the existing tests' style.
    - If a test fails because the source code is wrong, do not touch the test: report it as a bug.

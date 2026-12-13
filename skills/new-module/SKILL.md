@@ -17,7 +17,7 @@ Reference examples: `template_module.py` and `template_test.py` in this folder. 
 6. Read settings from Hydra configs in `config/` rather than hard-coding values.
 7. Keep lines at or under 120 characters.
 
-## Test (`tests/test_<module>.py`)
+## Test (the test path in CLAUDE.md's Layout section, for example `tests/test_<module>.py`)
 
 1. Import with `from src.<area>.<module> import <name>`.
 2. Use pytest fixtures with `tmp_path` and `monkeypatch`; never touch real files outside `tmp_path`.

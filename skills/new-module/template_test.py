@@ -1,6 +1,7 @@
 """Template test: copy its structure, not its contents.
 
-Copy to tests/test_<module>.py. It shows this project's test conventions:
+Copy to the test path in CLAUDE.md's Layout section (for example tests/test_<module>.py).
+It shows this project's test conventions:
 - one behaviour per test, named test_<expected_behaviour>, annotated -> None
 - files only under tmp_path, never real data
 - the happy path, every except branch, the defaults, and edge cases are covered
