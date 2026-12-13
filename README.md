@@ -22,7 +22,7 @@ Projects made from the template run both commands in `make setup`.
 ## What a project needs
 
 - A `CLAUDE.md` with a `## Layout` section that names the test path, for example `tests/test_<module>.py` or `tests/unit/<package>/test_<module>.py`. `check-work` and `new-module` read it.
-- `make test` and `make check`, with the environment managed by uv.
+- `make test` and `make check`, with the environment managed by uv or conda.
 
 ## License
 

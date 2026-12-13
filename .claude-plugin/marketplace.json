@@ -8,7 +8,7 @@
     {
       "name": "ai-project",
       "source": "./",
-      "description": "Claude Code skills for projects made from ai-project-folder-structure"
+      "description": "Claude Code skills for projects made from ai-project-template-uv and ai-project-template-conda"
     }
   ]
 }
